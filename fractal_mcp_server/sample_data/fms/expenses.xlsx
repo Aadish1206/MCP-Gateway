@@ -1,0 +1,4 @@
+date,cost_center,project,vendor,category,amount,currency
+2025-01-08,CC1001,FS-ALPHA,Azure,Cloud,12345,USD
+2025-02-12,CC1002,FS-BETA,AWS,Cloud,9876,USD
+2025-03-05,CC1001,FS-ALPHA,Infosys,Consulting,5000,USD

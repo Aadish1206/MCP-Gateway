@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pandas
+openpyxl
+vaderSentiment
+PyMuPDF==1.24.10
+scikit-learn
+numpy
+python-dateutil

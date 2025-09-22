@@ -1,0 +1,4 @@
+emp_id,team,question_id,rating,comment_text,date
+E001,DataScience,Q5,4,"Great mentorship, but long hours",2025-03-21
+E002,Finance,Q3,2,"Poor communication from managers",2025-03-22
+E003,Analytics,Q4,5,"Good career growth opportunities",2025-03-23

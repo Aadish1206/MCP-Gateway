@@ -1,0 +1,4 @@
+emp_id,dept,grade,location,doj,separation_date,manager_id
+E001,Analytics,G5,Bangalore,2019-06-01,,M010
+E002,Analytics,G4,Bangalore,2021-02-15,2024-11-30,M011
+E003,Finance,G6,Mumbai,2020-08-01,,M012
